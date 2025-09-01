@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>arraymethods</title>
+    </head>
+    <body>
+        <script>
+            var  arr = ["apple","banana","mango"]
+            console.log(arr)
+            arr.push("lemon")
+            console.log(arr)
+
+            
+            arr.pop()
+            console.log(arr)
+
+            arr.shift()
+            console.log(arr)
+
+            arr.unshift("goa")
+            console.log(arr)
+
+            arr.length
+            console.log(arr.length)
+
+             console.log(arr.includes("goa"))
+
+             let man="aged"
+             console.log(man.indexOf("g"))
+
+             let nums = [1,2,3,4];
+             let dash = nums.join("_");
+             console.log(dash)
+
+             let x = ["sonu","sunil"]
+             let y = x.join("friend")
+             document.writeln(y)
+             console.log(y)
+
+
+
+
+             var i = ["10","20"]
+             var j = i.join("+s")
+             console.log(j)
+             document.writeln(j)
+
+
+
+             var c = [10,20,30,60,40]
+             var d = c.slice(0,3);
+             console.log(d);
+
+
+             var b = ["10","20","30","40"]
+             b.splice(0,2,"son")
+             document.writeln("<h2>"+b+"</h2>")
+
+             let prices = [100,200,300]
+             let lables = prices.map(p => "rs" +p)
+             document.writeln(lables)
+
+
+             var xy = [300,400,500,600]
+             var su = xy.map(a => "this" +a)
+             document.writeln(su)
+
+
+
+             var j = [200,300,400,500]
+             var c = j.map(a =>{
+                sum = 0;
+                for(var i of j){
+                    sum = sum+i;
+                }
+             })
+             console.log(sum)
+
+
+
+             var sad = [10,20,30];
+             var d = sad.reduce((acc,val) => acc + val,0);
+             console.log(d);
+             sad.forEach((item)=>document.write("<h2>"+item+"</h2>"))
+
+
+
+             var students =["ram","sam","don"]
+             students.forEach((student)=>document.writeln("<h1>"+student+"</h1>"))
+
+
+             students.map((student)=>student+"log")
+             document.write(students)
+
+
+            var su = students.map(a => "son" +a)
+             document.write(su)
+
+
+             var numbers=[20,30,40,15,25,38]
+              var xac =numbers.filter((n)=>n>20)
+             document.write(xac)
+
+
+
+
+             var num = [300,400,500,150,240,409]
+             var g =num.filter((s)=> s<=300)
+             document.write("<h1>"+g+"</h1>")
+
+
+             var total = numbers.reduce((ac,v)=>ac*v,1)
+             document.write(total)
+
+
+                var j = [280,389,453,657,8976,9087,6544]
+                var nf = j.reduce((ac,v)=>ac+v,0)
+                document.write("<h1>"+nf+"</h1>")
+
+
+             
+
+
+
+
+        </script>
+        <script>
+        </script>
+        <script>
+            var ar = ["seetha","geetha","sunitha"]
+            document.writeln(ar)
+            ar.push("ravii")
+             document.writeln(ar)
+
+
+             ar.pop()
+              document.writeln("<h2>"+ar+"</h2>")
+
+
+              ar.shift()
+         document.writeln("<h2>"+ar+"</h2>")
+
+         ar.unshift("sen")
+         document.writeln("<h2>"+ar+"</h2>")
+
+
+
+         ;document.writeln("<h2>"+ar.includes("sen")+"</h2>")
+
+
+         document.writeln("<h2>"+ar.length+"</h2>")
+
+
+         let ma = [10,20,30]
+          var maa =  ma.map(a=>"we" +a)
+         document.writeln("<h2>"+maa+"</h2>")
+         
+
+         var xy = [300,400,500,600]
+             var su = xy.map(a => "this" +a)
+             document.writeln(su)
+
+
+
+
+             let v = [20,30,40]
+             var u = v.map(a=>"+" +a)
+             document.writeln("<h1>"+u+"</h1>")
+
+
+             var u = [20,30,40]
+             var a = u.reduce((ac,v)=>ac*v)
+             document.write(a)
+
+             var r = u.filter((i)=>i>=30)
+               document.write(r)
+
+
+               let nu = [1,2,3,4];
+             let da = nums.join("_");
+             console.log(da)
+
+        </script>
+
+
+
+
+
+
+
+    </body>
+</html>

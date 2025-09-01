@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>postmethood</title>
+    </head>
+    <body>
+       <!---- <form name="formdata">
+            <input type="text" id="title">
+            <input type="text" id="description">
+            <button type="button" onclick="addNewProduct()">clickme</button>
+        </form>
+        <script>
+            function addNewProduct(){
+                var add = document.forms["formdata"]
+                console.log(add)
+                var object={
+                    title:add["title"].value,
+                    description:add["description"].value
+                }
+                var ajax = new XMLHttpRequest();
+                ajax.open("POST","https://dummyjson.com/products/add")
+                ajax.onreadystatechange=()=>{
+                if(ajax.readyState===4 && ajax.status===201){
+                    console.log(ajax.responseText)
+                }
+                }
+                ajax.send(JSON.stringify(object))
+            }
+        </script>
+
+
+
+    <!--<form name="data">
+     <input type="text" id="title">
+     <input type="text" id="desription">
+     <button type="button" onclick="addNew()">heee</button>
+    </form>
+
+    <script>
+        function addNew(){
+        var add = document.forms["data"]
+        console.log(add)
+        var addItem = {
+            title:add["title"].value,
+            description:add["desription"].value
+        }
+        var ram = new XMLHttpRequest();
+        ram.open("PUT","https://dummyjson.com/products/1")
+        ram.setRequestHeader("content-type","application/json")
+        ram.onreadystatechange=()=>{
+            if(ram.readyState===4 && ram.status===200){
+                console.log(ram.responseText)
+            }
+        }
+        ram.send(JSON.stringify(addItem))
+    }
+    </script>-->
+
+
+
+
+      <!--<form name="data">
+        <input type="text" placeholder="name" id="title">
+        <input type="text" placeholder="desc" id="description">
+        <button type="button" onclick="addNew()">click me</button>
+      </form>
+
+      <script>
+        function addNew(){
+        var formdata= document.forms["data"]
+        console.log(formdata)
+         var addItem = {
+             title:add["title"].value,
+             description:add["description"].value
+         }
+        var ram = new XMLHttpRequest();
+        ram.open("POST","https://dummyjson.com/products/add")
+        ram.onreadystatechange=()=>{
+            if(ram.readyState===4 && ram.status===201){
+                console.log(ram.responseText)
+            }
+        }
+        ram.send(JSON.stringify(addItem))
+
+        }
+      </script>-->
+      <script>
+        var naidu = new XMLHttpRequest();
+        naidu.open("GET","https://dummyjson.com/products")
+        naidu.onreadystatechange=()=>{
+            if(naidu.readyState === 200 && naidu.status === 4){
+                console.log(responseText)
+            }
+            let ob = JSON.parse(naidu.responseText);
+            document.writeln(ob.product);
+
+            for(var x of ob){
+                document.writeln(x)
+            }
+
+        }
+        naidu.send();
+      </script>
+    </body>
+</html>

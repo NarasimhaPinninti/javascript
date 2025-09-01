@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>interaction</title>
+    </head>
+    <body>
+        <h1 id="demo">styles</h1>
+        <button onclick="given('green','red')">clickme</button>
+        <!--<button onclick="given('white')">click</button>
+        <button id="bond">clicked</button>-->
+
+
+        <script>
+            var x=document.getElementById("demo")
+            x.innerHTML="mee to"
+            x.style="color:red"
+
+
+            function given(bgcolor,tcolor){
+                x.style="background-color:"+bgcolor+";font-size:30px";"color:red";
+            }
+
+        </script>
+    </body>
+</html>

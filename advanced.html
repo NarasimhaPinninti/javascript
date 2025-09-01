@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>advanced functions</title>
+    </head>
+    <body>
+
+
+        <button onclick="testAsync()">clickme</button>
+        <script>
+            //aync function    try and catch
+
+
+
+
+
+
+            async function testAsync(){
+                try {
+                    var ajax = new XMLHttpRequest();
+                    ajax.open("GET","https://dummyjson.com/products");
+                    ajax.onreadystatechange=()=>{
+                        if(ajax.readyState === 4 && ajax.status === 200){
+                            document.write("ajax.responseText");
+                            console.log("ajax.responseText");
+                            var result = JSON.parse(ajax.responseText);
+                            document.writeln("id::"+result.products)
+
+                            for(var product of result.products){
+                                document.writeln("<h1>"+product.id+"</h1>")
+                                document.writeln(product.title)
+                           }
+                        }
+                   }
+                    ajax.send();
+                  
+                }
+                catch (error) {
+                console.error("error::",error);
+                documet.write("error::" , error)
+
+               }
+            }
+                
+        </script>
+
+
+
+<script>
+    var a =10;
+    var b =20;
+    const sum = (a,b)=> a+b;
+    console.log(sum)
+    document.writeln(sum)
+
+
+
+//backtiks
+
+    const c = 'john';
+    document.writeln(`hii how are you ${c}`)
+
+
+
+
+    let x = 29
+    let y =30
+    let g =20
+    document.writeln(`x is middle betweenn both y and g have age is ${x} and y has age is ${y} and then g has ${g}`)
+
+
+
+
+
+    //spread and rest operators
+
+
+    const arr1 = [1,2,3]
+    const arr2 = [...arr1,4,5,6]
+    document.writeln(arr2)
+    var res = arr2.reduce((ac,v)=>ac+v,0)
+    document.writeln("<h1>"+res+"</h1>")
+
+
+
+
+
+    ///destructing arrays
+
+    const[first,second] = [10,20]
+    document.writeln("<h2>"+first+"</h2>")
+
+
+
+    const user ={name:"ram",
+                 age:30
+     }
+     const{name,age} = user;
+
+
+
+
+
+
+     //set
+
+     var f = new Set([1,2,2,3,5,6,3,6]);
+     console.log(f)
+     document.writeln("<h2>"+f.Set+"</h2>")
+
+
+     //map
+      const mmap = new map();
+      mmap.Set('ram',30)
+      mmap.Set('som',40)
+      mmap.Set('jon',20)
+      console.log(mmap)
+
+
+
+
+
+ 
+</script>
+<script>
+    function Constructor(name,age){
+        this.name=name;
+        this.age=age;
+    }
+    const p1=new Constructor("suresh",25)
+    const p2=new Constructor("ravi",30)
+    console.log(p1.name);
+</script>
+
+     
+
+
+    </body>
+</html>

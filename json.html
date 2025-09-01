@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>jsonss</title>
+    </head>
+    <body>
+        <!--<script>
+            var ajax=new XMLHttpRequest();
+            ajax.open("GET","https://dummyjson.com/products/1")
+
+            ajax.onreadystatechange=()=>{
+                if(ajax.readyState===4 && ajax.status===200){
+                    console.log(ajax.responseText);
+                   // document.write(ajax.responseText)
+
+                    let result = JSON.parse(ajax.responseText)
+                    //document.writeln("id::"+result.products)
+
+                    document.write("id::"+result.id)
+                    document.write("title::"+result.title)
+
+                  //  for(let product of result.products){
+                       // document.write("<h2>"+product.id+"</h2>")
+                       // document.write("<h2>"+product.title+"</h2>")
+                       // document.write("<h3>"+product.description+"<h3>")
+                    }
+                }
+            ajax.send();
+        </script>-->
+
+
+   <!---- <script>
+        var ajax = new XMLHttpRequest();
+        ajax.open("GET","https://dummyjson.com/products/")
+
+
+        ajax.onreadystatechange=()=>{
+            if(ajax.readyState===4 && ajax.status===200){
+                console.log(ajax.responseText);
+
+                let jax=JSON.parse(ajax.responseText)
+                    document.write("id::"+jax.products)
+                    document.write("titel::"+jax.products)
+
+
+                    for(let product of jax.products){
+                        document.write("<h1>"+product.id+"</h1>")
+                        document.writeln("<h1>"+product.title+"</h1>")
+                    }
+            }
+        }
+        ajax.send();
+
+    </script>--
+
+    <script>
+        var abc=new XMLHttpRequest();
+        abc.open("GET","https://dummyjson.com/products")
+        abc.onreadystatechange=()=>{
+            if(abc.readyState===4 && status===200){
+                console.log(abc.responseText)
+            }
+        }
+        abc.send()
+    </script>-->
+
+
+    <script>
+        var ajax = new XMLHttpRequest();
+        ajax.open("GET","https://dummyjson.com/products")
+        ajax.onreadystatechange=()=>{
+            if(ajax.readyState===4 && ajax.status===200){
+                console.log(ajax.responseText)
+
+                let result = JSON.parse(ajax.responseText)
+                document.write(result.products)
+
+                for(let product of result.products){
+                    document.writeln("<h1>"+product.id+"</h1>")
+                    document.writeln("<h2>"+product.title+"</h2>")
+                    document.writeln(product.description)
+                }
+            }
+        }
+        ajax.send();
+    </script>
+    </body>
+</html>
